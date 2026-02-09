@@ -1,0 +1,6 @@
+{
+  "metric_name": "accuracy",
+  "delta_vs_baseline": 0.12,
+  "note": "example only"
+}
+
